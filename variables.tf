@@ -7,6 +7,8 @@ Required:
     - period
     - threshold
     - zone_id
+Optional:
+    - rate_limit_id
 EOT
 
   type = map(object({
@@ -33,9 +35,10 @@ EOT
         origin_traffic = optional(bool)
       }))
     })
-    period    = number
-    threshold = number
-    zone_id   = string
+    period        = number
+    threshold     = number
+    zone_id       = string
+    rate_limit_id = optional(string)
   }))
 }
 
